@@ -22,7 +22,7 @@
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:alt" content="Dante in red on a ledge in the dark wood, looking down into the circles of Hell.">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-D-ov1jRX.js"></script>
+  <script type="module" crossorigin src="./assets/index-eA0pB2w2.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-Cb7-wLjN.js">
   <link rel="modulepreload" crossorigin href="./assets/carving-De6ZPZ2T.js">
@@ -184,6 +184,8 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
   width:max-content;max-width:92vw; z-index:8; border:1px solid #926744; color:#fff3da;
   background:#100d17f7; padding:12px 18px; text-align:center; font:16px/1.5 var(--serif);
 }
+#film-rescue[data-interrupted] {top:50%;transform:translate(-50%,-50%);padding:16px 22px}
+#film-rescue[data-interrupted] a {display:block;margin:5px auto 0;padding:9px 15px}
 #film-rescue a {margin-left:4px; color:#ffd193; white-space:nowrap;text-underline-offset:3px}
 @media(max-height:480px) {#film-rescue {top:12px;padding:7px 14px;}}
 </style>
@@ -524,7 +526,8 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
     };
     function check(){
       clearTimeout(timer);
-      if(lost)return suggest('3D graphics were interrupted.');
+      fallback.toggleAttribute('data-interrupted',lost);
+      if(lost)return suggest('Playback paused until 3D graphics return.');
       if(cover.dataset.view!=='tour'||!pause.hidden||!byId('tour-replay').hidden)return suggest();
       if(!status.hidden)return suggest('The recorded edition is also available.');
       timer=setTimeout(()=>suggest('The 3D scenes are still loading.'),9600);
