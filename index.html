@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a10">
+  <link rel="icon" href="./assets/laurel-DMg0M3ou.svg" type="image/svg+xml">
+  <title>Dante’s Divine Comedy · Inferno | Eric Winter</title>
+  <meta name="author" content="Eric Winter">
+  <meta name="description" content="Follow Dante and Virgil from the dark wood to the stars. An independent, interactive adaptation of all 34 cantos of Inferno by Eric Winter.">
+  <link rel="canonical" href="https://ericeugenewinter.github.io/inferno/">
+  <link rel="preload" href="./assets/frontispiece-CgSfFmXX.jpg" as="image" fetchpriority="high">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dante’s Divine Comedy">
+  <meta property="og:title" content="Dante’s Divine Comedy · Inferno | Eric Winter">
+  <meta property="og:url" content="https://ericeugenewinter.github.io/inferno/">
+  <meta property="og:description" content="Follow Dante and Virgil from the dark wood to the stars. An independent, interactive adaptation of all 34 cantos of Inferno by Eric Winter.">
+  <meta property="og:image" content="https://ericeugenewinter.github.io/inferno/assets/frontispiece-CgSfFmXX.jpg">
+  <meta property="og:image:alt" content="Dante in red on a ledge in the dark wood, looking down into the circles of Hell.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="module" crossorigin src="./assets/index-DPuW3UBG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
+  <link rel="modulepreload" crossorigin href="./assets/three.module-Cb7-wLjN.js">
+  <link rel="modulepreload" crossorigin href="./assets/carving-De6ZPZ2T.js">
+  <link rel="modulepreload" crossorigin href="./assets/pilgrim-score-CaDDOBKm.js">
+  <link rel="modulepreload" crossorigin href="./assets/inferno-07-6Mvtk8zy.js">
+  <link rel="modulepreload" crossorigin href="./assets/inferno-08-CNmXgnjJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/inferno-river-terrain-BIwKMmo4.js">
+  <link rel="modulepreload" crossorigin href="./assets/river-score-ClXmR7E2.js">
+  <link rel="modulepreload" crossorigin href="./assets/thornwood-trees-Dup2lrum.js">
+  <link rel="modulepreload" crossorigin href="./assets/inferno-malebolge-terrain-DNpOabFM.js">
+  <link rel="modulepreload" crossorigin href="./assets/diviners-score-Bo8QbnVW.js">
+  <link rel="modulepreload" crossorigin href="./assets/scaling-4kl3dJ3q.js">
+  <link rel="modulepreload" crossorigin href="./assets/thieves-score-B4WiH2lN.js">
+  <link rel="modulepreload" crossorigin href="./assets/route-curve-z3RO1Lc5.js">
+  <link rel="modulepreload" crossorigin href="./assets/changes-score-CE6r47zD.js">
+  <link rel="modulepreload" crossorigin href="./assets/flames-score-Bl7Q7jdj.js">
+  <link rel="modulepreload" crossorigin href="./assets/fraud-score-BrIFfrpr.js">
+  <link rel="modulepreload" crossorigin href="./assets/discord-score-BuZaWvt0.js">
+  <link rel="modulepreload" crossorigin href="./assets/falsifiers-score-BchZcBoN.js">
+  <link rel="modulepreload" crossorigin href="./assets/counterfeit-score-Wv2VxuM3.js">
+  <link rel="modulepreload" crossorigin href="./assets/giants-score-Bm7Os6yD.js">
+  <link rel="modulepreload" crossorigin href="./assets/ice-score-BC1f18Ir.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Dp8hb7xu.css">
+<style>:root{--cover-art:url("./assets/frontispiece-CgSfFmXX.jpg")}
+/* The web frontispiece. Keep its typography separate from the performance. */
+body[data-view=title] {background:#090a10;overflow:auto}
+body[data-view=title] main {min-height:100dvh;display:flex;align-items:center}
+body[data-view=title] .cover {
+  position:relative; inset:auto; transform:none; width:min(56vw,930px); max-width:none;
+  padding:clamp(56px,7vh,100px) 0; margin-left:7vw; text-shadow:0 2px 12px #07080b;
+}
+body[data-view=title] .shade {
+  background-image:linear-gradient(90deg,#06080df0,rgba(6,8,13,.64) 39%,transparent 67%),var(--cover-art);
+}
+.cover .rubric,#foreword .rubric {
+  font:550 clamp(11px,.91vw,15px)/1.45 var(--sans); text-transform:uppercase;
+  letter-spacing:.21em; color:#f5c68b; display:flex; align-items:center; gap:14px
+}
+.cover .rubric:before,#foreword .rubric:before {
+  content:""; width:7px; height:7px; background:#e6aa63; transform:rotate(45deg);
+}
+.cover h1 {font-size:min(7.45vw,13.2vh,146px); margin:.28em 0 .19em}
+.cover .byline {
+  font:italic clamp(18px,1.53vw,32px)/1.4 var(--serif);
+  margin:0 0 0 .1em; color:#f4ddbd;
+}
+.cover .byline strong {font-weight:400; color:#ffcf90}
+.cover .preamble {
+  max-width:min(26.5em,46vw);
+  font:400 clamp(18px,1.41vw,29px)/1.43 var(--serif); color:#f9eede;
+  margin:clamp(16px,3.6vh,40px) 0 clamp(19px,4.6vh,58px) .13em;
+  text-wrap:pretty
+}
+#read-note,.cover a,#foreword a {
+  display:inline; border:none; font:inherit; white-space:nowrap; color:#fac680;
+  padding:0; text-decoration:underline; text-decoration-thickness:1px;
+  text-underline-offset:.21em; text-decoration-color:#edb67590;
+}
+#read-note {margin-left:.15em;font-style:italic}
+#read-note:hover,.cover a:hover,#foreword a:hover {color:#fff4d7;text-decoration-color:currentColor}
+.cover button:focus-visible,.cover a:focus-visible,#foreword :focus-visible {outline:2px solid #ffce8b; outline-offset:4px}
+.cover .folio {display:flex; gap:6px 20px;align-items:center;flex-wrap:wrap}
+.cover .folio a {font-style:normal}
+.cover #browse-scenes {min-height:44px}
+#web-status {margin:10px 0 0 2px;max-width:30em;font:14px/1.55 var(--sans);color:#eddaba}
+body[data-web=waiting] #web-status:before {content:"";display:inline-block;vertical-align:middle;margin-right:10px;width:6px;height:6px;transform:rotate(45deg);background:#f4bb70}
+body[data-web=ready] #web-status,body[data-web=unavailable] .cover-actions,body[data-web=unavailable] .cover .folio label,
+body[data-web=unavailable] :is(#expand,#sound-switch,#error),body[data-view=title] .controls {display:none}
+body[data-web=unavailable] .cover .film-link {
+  background:#ffda9d;color:#211511;font:600 15px var(--sans);text-decoration:none;
+  padding:14px 23px;text-shadow:none;
+}
+body[data-web=unavailable] .film-link:hover {background:#ffeace}
+#foreword {
+  position:fixed; width:min(94vw,680px);max-width:100vw; max-height:92dvh; overflow:auto;
+  padding:clamp(25px,5.2vw,54px); background:linear-gradient(155deg,#281c20,#100f16 57%);
+  box-shadow:0 18px 80px #000a; color:#f4e7d5;
+  border:1px solid #996d46; overscroll-behavior:contain; scrollbar-color:#986539 #151115;
+}
+#foreword::backdrop {background:#040509d9}
+#foreword .close-note {font:32px/1 var(--serif);width:44px;height:44px;position:absolute;top:11px;right:12px;color:#ffc782}
+#foreword .close-note:hover {color:white}
+#foreword .rubric {font-size:11px;margin-right:22px}
+#foreword h2 {font-size:clamp(30px,6.3vw,43px);letter-spacing:-.033em;line-height:1.1;margin:.38em 0 .64em;color:#fff0d6;text-wrap:balance}
+#foreword .letter {font:19px/1.44 var(--serif)}
+#foreword .letter p {margin:0 0 .74em;text-wrap:pretty}
+.foreword-end {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 24px}
+#foreword cite {font:italic 17px var(--serif);color:#edbb80}
+#foreword .primary {font:500 14px var(--sans);padding:12px 18px;background:#f7cd8d;color:#281d15}
+#foreword .primary:hover {background:#ffe0a8}
+#colophon {border-top:1px solid #aa815040;font:14px/1.55 var(--sans);color:#ddccbb}
+#colophon summary {padding:17px 0 6px;cursor:pointer;font-size:14px;color:#eec38f}
+#colophon p:last-child {margin-bottom:0}
+@media(min-aspect-ratio:1/1) and (max-width:1100px) {
+  .cover-actions {gap:6px 12px}
+  .cover-actions button {padding:10px 14px;font-size:13px}
+  .cover h1 {font-size:min(7.3vw,12.8vh)}
+  .cover .preamble {max-width:49vw}
+}
+@media(max-aspect-ratio:1/1) {
+  body[data-view=title] main {align-items:flex-end}
+  body[data-view=title] .shade {
+    background:linear-gradient(0deg,#080a11 3%,#080910fa 32%,#080911cd 52%,transparent 81%),
+        var(--cover-art) 82% top / auto 62% no-repeat #080a11;
+  }
+  body[data-view=title] .cover {width:88vw; margin:0 6vw; padding:78px 0 max(5dvh,env(safe-area-inset-bottom))}
+  .cover h1 {font-size:clamp(43px,min(13vw,8.4dvh),100px)}
+  .cover .byline {font-size:clamp(16px,3.8vw,25px)}
+  .cover .preamble {max-width:min(87vw,29em);font-size:clamp(17px,3.8vw,22px);margin-block:2.6dvh 3.2dvh;line-height:1.36}
+  .cover .rubric {font-size:11px;letter-spacing:.17em;gap:10px}
+  .cover-actions {gap:4px 12px}
+  .cover-actions button {padding:9px 14px}
+  .cover .folio {margin-top:9px;gap:5px 16px}
+  .cover .folio a {padding:6px 0}
+}
+@media(max-width:420px) {
+  #foreword {padding:27px 21px}
+  #foreword .letter {font-size:18px}
+  #foreword .rubric {font-size:10px; letter-spacing:.16em}
+  .cover .folio {font-size:15px}
+}
+@media(max-height:608px) and (min-aspect-ratio:1/1) {
+  body[data-view=title] .cover {padding:17px 0;margin-left:5vw;width:65vw}
+  .cover .rubric {font-size:10px}
+  .cover h1 {font-size:min(6.8vw,11.5vh);margin:.16em 0;line-height:1}
+  .cover .byline {font-size:16px}
+  .cover .preamble {font-size:16px;line-height:1.24;max-width:56vw;margin-block:11px 14px}
+  .cover-actions {gap:4px 10px}
+  .cover-actions button,.cover #browse-scenes {padding:7px 10px; min-height:35px; font-size:13px}
+  .cover #browse-scenes {padding-inline:0}
+  .cover .folio {font-size:15px;margin-top:6px}
+}
+@media(max-height:645px) and (max-aspect-ratio:1/1) {
+  body[data-view=title] .cover {padding-bottom:19px}
+  body[data-view=title] .shade {background-size:cover,auto 70%;background-position:0 0,80% top}
+  .cover h1 {font-size:min(12.5vw,8.5vh)}
+  .cover .preamble {font-size:16px;margin-block:13px;line-height:1.27}
+  .cover-actions button,.cover #browse-scenes {padding:8px 10px;min-height:40px}
+  .cover #browse-scenes {padding-inline:0}
+  .cover .folio {margin-top:6px;gap:0 15px}
+}
+@media(max-height:365px) and (min-aspect-ratio:1.45) {
+  body[data-view=title] .cover {width:76vw;padding:8px 0}
+  .cover .preamble {width:65vw;max-width:400px;font-size:15px;line-height:1.2;margin-block:7px 9px}
+  .cover .byline {font-size:15px}
+  .cover h1 {font-size:clamp(27px,5.35vw,38px);line-height:1.08;margin-block:.22em}
+  .cover h1 br {display:none}
+  .cover h1 span::before {content:" "}
+  .cover-actions button,.cover #browse-scenes {font-size:12px;padding:7px}
+  .cover #browse-scenes {padding:7px 0}
+  .cover .folio {gap:4px 14px;font-size:14px}
+}
+@media(max-width:365px) {
+  .cover .folio {font-size:14px;gap:2px 10px}
+  .cover .folio a {font-size:14px}
+}
+</style>
+<noscript><style>.cover-actions,.cover .folio label,#web-status,#sound-switch{display:none!important}</style></noscript>
+</head>
+<body data-view="title" data-web="waiting">
+  <canvas id="view" aria-label="Three-dimensional view of the dark wood"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <div id="story-veil" aria-hidden="true"></div>
+  <div id="entrance" aria-hidden="true"></div>
+  <button type="button" id="sound-switch" aria-label="Mute sound" aria-pressed="true">
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3 9h4l5-4v14l-5-4H3z"/>
+      <path class="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/>
+      <path class="muted" d="M16 10l5 5m0-5-5 5"/>
+    </svg>
+  </button>
+  <button type="button" id="expand" aria-label="Enter fullscreen" title="Enter fullscreen" hidden>
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/>
+      <path d="M9 3V9H3M21 9H15V3M15 21V15H21M3 15H9V21"/>
+    </svg>
+  </button>
+  <header class="mast">
+    <button class="title-link" id="title-link" type="button">Divine Comedy</button>
+    <span class="mast-context" id="study-label" hidden></span>
+  </header>
+  <main>
+    <section class="cover" id="cover" aria-labelledby="book-title">
+      <div class="rubric">Inferno &nbsp;·&nbsp; Cantos I–XXXIV</div>
+      <h1 id="book-title">Dante’s<br><span>Divine Comedy</span></h1>
+      <p class="byline">An independent project by <strong>Eric Winter</strong></p>
+      <p class="preamble">I began this project because, in reading Dante, I wanted to see precisely what he saw. I had scarcely anticipated becoming quite so concerned with the seating arrangements upon the back of a monster. <button id="read-note" type="button" aria-haspopup="dialog" hidden>Read on <span aria-hidden="true">→</span></button></p>
+      <div class="cover-actions">
+        <button class="primary" id="start-tour" type="button" disabled><svg width="11" height="13" viewBox="0 0 11 13" fill="currentColor" aria-hidden="true"><path d="M1 1l9 5.5L1 12z"/></svg><span id="tour-label">5-minute tour</span></button>
+        <button class="secondary" id="enter" type="button" disabled>Full journey</button>
+        <button class="secondary" id="browse-scenes" type="button" aria-haspopup="dialog" aria-keyshortcuts="I" disabled><svg width="21" height="19" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 5 2 1 3v13q6-1.5 11 1.5Q17 14.5 23 16V3c-4-1-7-1-11 2v12.5"/><path d="M4 7q3-.5 5 1M15 8q2-1.5 5-1"/></svg>Browse scenes</button>
+        <button class="secondary" id="resume-reading" type="button" hidden>Resume journey</button>
+      </div>
+      <p class="folio"><label>Tour pace <select id="tour-pace" aria-label="Tour pace"></select></label></p>
+      <p id="web-status" role="status">Loading the interactive edition…</p><noscript><p>Enable JavaScript to enter the interactive edition.</p></noscript>
+    </section>
+    <section class="intro" id="intro" aria-label="Introduction" hidden>
+      <p>You are Dante Alighieri.</p>
+      <p>Midway through your life, you find yourself lost in a dark wood.</p>
+      <p>You cannot clearly remember how you entered.</p>
+      <button class="primary" id="intro-continue" type="button">Continue</button>
+    </section>
+    <section class="comic" id="comic" aria-labelledby="passage-title" hidden>
+      <h2 class="sr-only" id="passage-title"></h2>
+      <div class="comic-panel" id="comic-panel" tabindex="-1">
+        <div class="comic-face" id="comic-face">
+          <div class="comic-copy" id="comic-copy" aria-live="polite" aria-atomic="true"></div>
+        </div>
+        <div class="comic-actions" id="comic-actions">
+          <button class="reader-action" id="text-continue" type="button">Continue Text <span aria-hidden="true">›</span></button>
+        </div>
+      </div>
+      <p id="passage-end" class="passage-end" role="status"></p>
+    </section>
+    <section class="tour-screen" id="tour-screen" aria-label="Inferno highlights tour" hidden>
+      <div class="tour-status">
+        <button type="button" id="tour-index" aria-label="Browse scenes" title="Browse scenes (I)" aria-haspopup="dialog" aria-keyshortcuts="I" hidden><svg width="21" height="19" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 5 2 1 3v13q6-1.5 11 1.5Q17 14.5 23 16V3c-4-1-7-1-11 2v12.5"/><path d="M4 7q3-.5 5 1M15 8q2-1.5 5-1"/></svg></button>
+        <span id="tour-kicker">Highlights tour</span>
+        <select id="tour-scenes" aria-label="Jump to a tour scene" title="Jump to a tour scene" hidden></select>
+        <progress id="tour-progress" max="1" value="0" aria-label="Tour progress"></progress>
+      </div>
+      <div class="tour-caption" id="tour-caption" aria-live="polite">
+        <h2 id="tour-title" hidden></h2>
+        <img class="tour-portrait" id="tour-face" alt="" hidden>
+        <span id="tour-voice" class="comic-speaker">Narration</span>
+        <p id="tour-copy"></p>
+      </div>
+      <div class="tour-tools">
+        <div class="tour-navigation" id="tour-navigation" role="group" aria-label="Browse tour scenes" hidden>
+          <button class="reader-action" id="tour-previous" aria-keyshortcuts="ArrowLeft" title="Previous scene (←)" type="button" aria-label="Previous scene">Previous</button>
+          <button class="reader-action" id="tour-next" aria-keyshortcuts="ArrowRight" title="Next scene (→)" type="button">Next scene</button>
+        </div>
+        <button class="reader-action" id="tour-pause" type="button" aria-keyshortcuts="P" title="Pause or resume (P)">Pause</button>
+        <button class="reader-action" id="tour-explore" type="button" hidden aria-label="Explore this scene">Explore<span class="tour-long"> this scene</span></button>
+        <label class="motion"><input id="tour-reduced" type="checkbox"> Reduced motion</label>
+        <button class="reader-action" id="tour-replay" type="button" hidden>Replay tour</button>
+        <button class="reader-action" id="tour-journey" type="button" hidden>Full journey</button>
+        <button class="reader-action" id="tour-retry" type="button" hidden>Try again</button>
+        <button class="reader-action" id="tour-title-back" type="button">Title</button>
+      </div>
+    </section>
+    <section class="passage-panel thought-panel" id="thought-panel" aria-labelledby="thought-title" hidden>
+      <p class="folio" id="thought-ref"></p>
+      <h2 id="thought-title"></h2>
+      <div class="narration" id="narration"></div>
+    </section>
+    <section class="study-panel" id="study-panel" aria-labelledby="model-title" hidden>
+      <p class="folio"></p>
+      <div role="group" aria-label="Character" class="model-picks">
+        <button type="button" data-model="lonza" aria-pressed="true">Spotted beast</button>
+        <button type="button" data-model="lion" aria-pressed="false">Lion</button>
+        <button type="button" data-model="wolf" aria-pressed="false">She-wolf</button>
+        <button type="button" data-model="virgil" aria-pressed="false">Virgil</button>
+        <button type="button" data-model="dante" aria-pressed="false">Dante</button>
+        <button type="button" data-model="geryon" aria-pressed="false">Geryon</button>
+      </div>
+      <h2 id="model-title">The lonza</h2>
+      <p class="location-note" id="model-note">Spotted coat, low shoulders, watchful tail.</p>
+      <div id="clips" role="group" aria-label="Animation clips" class="model-picks"></div>
+      <p class="study-status" id="study-status" role="status"></p>
+    </section>
+    <p class="error" id="error" role="alert" hidden></p>
+    <div class="load-notice" id="load-notice" hidden>
+      <span role="status" id="load-status"></span>
+      <button class="secondary" id="retry" type="button" hidden>Retry loading</button>
+    </div>
+  </main>
+  <footer class="controls">
+    <div class="passage-tools" id="passage-tools" role="group" aria-label="Passage playback" hidden>
+      <button class="reader-action" id="continue" title="Next passage (→)" aria-keyshortcuts="ArrowRight" type="button">Next Passage <span aria-hidden="true">›</span></button>
+      <button class="reader-action" id="auto" type="button" aria-pressed="false">Auto</button>
+      <button class="reader-action" id="open-menu" type="button" aria-haspopup="dialog">Menu</button>
+      <button class="reader-action" id="return-tour" type="button" hidden>Return to tour</button>
+    </div>
+    <div class="study-tools" id="study-tools" hidden>
+      <button class="secondary" id="front-model" type="button">Front</button>
+      <button class="secondary" id="reset-model" type="button">Three-quarter</button>
+      <button class="secondary" id="pause" type="button" aria-pressed="false">Pause animation</button>
+      <span class="hint">Drag to orbit</span>
+    </div>
+    <div class="display-tools" id="display-tools" hidden>
+      <label class="motion"><input id="reduced" type="checkbox"> Reduced motion</label>
+      <label class="pixels">Pixel size
+      <select id="pixels">
+        <option value="1" selected>1 px</option>
+        <option value="2">2 px</option>
+        <option value="3">3 px</option>
+        <option value="4">4 px</option>
+      </select>
+      </label>
+    </div>
+  </footer>
+  <dialog id="reading-menu" aria-labelledby="menu-title">
+    <header class="menu-header">
+      <div><h2 id="menu-title">Menu</h2><p id="passage-ref"></p></div>
+      <button class="secondary" id="find-passage" type="button" aria-haspopup="dialog" aria-keyshortcuts="/" title="Find a passage (/)">Find a passage</button>
+      <form method="dialog"><button class="secondary" type="submit" autofocus>Close</button></form>
+    </header>
+    <div class="menu-body">
+      <button id="reader-map" class="map-entry" type="button" aria-haspopup="dialog" aria-keyshortcuts="m" title="Map of Inferno (M)">
+        <svg viewBox="0 0 26 22" width="24" height="21" stroke="currentColor" stroke-width="1.45" fill="none" aria-hidden="true"><path d="M2 3Q13 6 24 3L13 20Z M5 8Q13 10 21 8 M8 13Q13 14 18 13"/></svg>
+        Map of Inferno
+      </button>
+      <label class="menu-jump">Go to canto <select id="canto-select"></select></label>
+      <label class="menu-jump">Go to passage <select id="passage-select"></select></label>
+      <div class="menu-playback">
+        <button class="secondary" id="pause-passage" type="button">Pause</button>
+        <button class="secondary" id="replay" type="button">Replay passage</button>
+        <button class="secondary" id="source" type="button">View source</button>
+        <button class="secondary" id="read-canto" type="button">Read full canto</button>
+      </div>
+      <div class="reading-settings" id="reading-settings">
+        <label class="menu-jump">Volume <input id="sound-level" type="range" min="0" max="100" value="68"></label>
+        <label class="menu-jump">Scene pace
+          <select id="scene-pace">
+            <option value="1">Unhurried</option>
+            <option value="1.7" selected>Brisk</option>
+            <option value="2">Quick</option>
+          </select>
+        </label>
+        <label class="menu-jump">Auto reading pace
+          <select id="reading-pace">
+            <option value="150">Unhurried</option>
+            <option value="210" selected>Standard</option>
+            <option value="280">Quick</option>
+          </select>
+        </label>
+        <label><input id="strong-backing" type="checkbox"> Stronger text backing</label>
+        <label><input id="larger-text" type="checkbox"> Larger text</label>
+      </div>
+      <button class="secondary" id="reading-title" type="button">Return to title</button>
+      <p id="progress-notice" hidden>Progress is kept for this session. This browser could not save it to storage.</p>
+    </div>
+  </dialog>
+  <dialog id="finder" aria-labelledby="finder-title">
+    <header class="menu-header">
+      <h2 id="finder-title">Find a passage</h2>
+      <form method="dialog"><button class="secondary" type="submit">Close</button></form>
+    </header>
+    <input type="search" id="finder-search" placeholder="Try “dark wood” or I.31" autocomplete="off" spellcheck="false" autofocus aria-label="Name, phrase or canto and line">
+    <p id="finder-status" role="status"></p>
+    <div id="finder-list">
+      <button class="secondary" id="finder-more" type="button" hidden>Show more</button>
+    </div>
+  </dialog>
+  <dialog id="canto-reader" aria-labelledby="canto-reader-title">
+    <header class="menu-header">
+      <h2 id="canto-reader-title"></h2>
+      <form method="dialog"><button class="secondary" type="submit" autofocus>Close</button></form>
+    </header>
+    <div class="edition-picker" role="group" aria-label="Choose a text for this canto"></div>
+    <p class="edition-status" role="status" hidden></p>
+    <div id="canto-reader-content" class="canto-reader-content" tabindex="0"></div>
+  </dialog>
+  <dialog id="source-dialog" aria-labelledby="source-title">
+    <header class="menu-header">
+      <div><h2 id="source-title">Source passage</h2><p id="source-ref"></p></div>
+      <form method="dialog"><button class="secondary" type="submit" autofocus>Close</button></form>
+    </header>
+    <div class="edition-head">
+      <h3 class="adaptation-heading">Modern English</h3>
+      <div class="edition-picker" role="group" aria-label="Choose a text for this passage"></div>
+    </div>
+    <p class="edition-status" role="status" hidden></p>
+    <div class="source-columns">
+      <div id="source-reading" role="region" aria-label="Modern-English paraphrase" tabindex="0"></div>
+      <div id="source-verse" role="region" aria-label="Numbered verse" tabindex="0"></div>
+    </div>
+    <footer>
+      <p id="source-edition"></p>
+      <div class="source-editions">
+        <a id="source-original" target="_blank" rel="noopener" hidden>Italian edition <span aria-hidden="true">↗</span></a>
+        <a id="source-link" target="_blank" rel="noopener">Longfellow at CCEL <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+  </dialog>
+  <dialog id="scene-index" aria-labelledby="index-heading">
+    <div class="index-page">
+      <header>
+        <h2 id="index-heading">Inferno</h2>
+        <label class="index-search">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="index-find" placeholder="Find a scene, name or canto" aria-label="Find a scene, name or canto" autocomplete="off" spellcheck="false">
+        </label>
+        <span id="index-keys" hidden><kbd>P</kbd> Pause &nbsp; <kbd>R</kbd> Replay scene &nbsp; <kbd>←</kbd> <kbd>→</kbd> Step</span>
+        <button id="index-map" class="map-entry" type="button" aria-keyshortcuts="m" title="Map of Inferno (M)" aria-haspopup="dialog">
+          <svg viewBox="0 0 26 22" width="24" height="21" stroke="currentColor" stroke-width="1.45" fill="none" aria-hidden="true"><path d="M2 3Q13 6 24 3L13 20Z M5 8Q13 10 21 8 M8 13Q13 14 18 13"/></svg>
+          Map
+        </button>
+        <span id="index-count" role="status"></span>
+        <button id="index-close" type="button" aria-label="Close scene index" autofocus>×</button>
+      </header>
+      <nav id="index-rail" aria-label="Jump to canto"></nav>
+      <select id="index-canto" aria-label="Jump to canto"><option value="">All cantos</option></select>
+      <div id="index-grid" role="group" aria-label="Start the tour from a scene">
+        <p id="index-empty" hidden>No matching scenes. <button id="index-clear" type="button">Show all</button></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="hell-map" aria-labelledby="map-title">
+    <div class="map-sheet">
+      <header>
+        <button id="map-back" type="button" aria-label="Back to map">‹</button>
+        <h2 id="map-title">Map of Inferno</h2>
+        <button id="map-here" type="button" hidden><i aria-hidden="true"></i>You are here</button>
+        <button id="map-close" type="button" aria-label="Close map" autofocus>×</button>
+      </header>
+      <div id="map-viewport">
+        <nav id="map-circles" aria-label="Choose a region of Inferno"></nav>
+      </div>
+      <section id="map-page" aria-labelledby="map-location">
+        <div id="map-head" aria-live="polite">
+          <p id="map-region"></p>
+          <h3 id="map-location" tabindex="-1"></h3>
+          <p id="map-story"></p>
+        </div>
+        <h4 id="map-list-title"></h4>
+        <div id="map-stops" role="group" aria-labelledby="map-list-title"></div>
+      </section>
+    </div>
+  </dialog>
+<dialog id="foreword" aria-labelledby="foreword-title">
+  <form method="dialog"><button class="close-note" type="submit" aria-label="Close introduction" autofocus>×</button></form>
+  <header>
+    <div class="rubric">A note from Eric Winter</div>
+    <h2 id="foreword-title">Of the seating arrangements</h2>
+  </header>
+  <div class="letter">
+    <p>One would imagine that, of the two gentlemen about to descend into the eighth circle of Hell upon the back of Geryon, the guide would sit in front.</p>
+    <p>He sits behind.</p>
+    <p>Virgil is quite particular about this. He wishes to be between Dante and the tail. A few lines later, Dante, who is by now thoroughly terrified, wishes to ask Virgil to hold him. He doubts that he has managed to say a word. Virgil has already put his arms around him.</p>
+    <p>How very like Virgil, I thought, to answer a request Dante could scarcely make.</p>
+    <p>I undertook this adaptation of the <i>Inferno</i> independently, as an outgrowth of my reading of the <i>Divine Comedy</i>. In endeavoring to get the monster right, I found myself returning to the poem to see precisely where one man had put his arms. I should very much like you to notice them, too.</p>
+  </div>
+  <div class="foreword-end">
+    <cite>Inferno XVII, 79–99</cite>
+    <button id="visit-flight" type="button" class="primary" hidden>See the flight <span aria-hidden="true">→</span></button>
+  </div>
+  <details id="colophon">
+    <summary>About the adaptation and credits</summary>
+    <p>The 103 scenes in the tour follow Dante from the dark wood to the stars. <b>Full journey</b> covers all 34 cantos. In its menu, choose <b>View source</b> to compare the modern English paraphrase with Dante’s Italian or Henry Wadsworth Longfellow’s 1867 translation.</p>
+    <p>Concept, creative direction and editorial decisions by Eric Winter. I used OpenAI Codex for implementation, 3D modeling, animation, sound and help drafting the modern English. The cover and dialogue portraits were made with OpenAI ImageGen.</p>
+    <p>Texts by Dante Alighieri and Henry Wadsworth Longfellow. <a href="https://www.gutenberg.org/ebooks/1009" target="_blank" rel="noopener">Italian text</a> · <a href="https://www.gutenberg.org/ebooks/1001" target="_blank" rel="noopener">English verse</a> · <a href="./assets/THREE-LICENSE.txt" target="_blank" rel="noopener">Three.js license</a></p>
+    <p>Reading progress and settings are saved in this browser. No account is needed.</p>
+  </details>
+</dialog>
+
+<script>
+// Small non-module script, independent of the 3D bundle.
+(() => {
+  const byId=id=>document.getElementById(id);
+  const cover=document.body;
+  const button=byId('start-tour');
+  const status=byId('web-status');
+  const note=byId('foreword');
+  const error=byId('error');
+  const launch=byId('read-note');
+  launch.hidden=false;
+  launch.onclick=()=>{
+    note.showModal();
+    note.scrollTop=0;
+  };
+  note.addEventListener('click',e=>{
+    if(e.target!==note)return;
+    const r=note.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)note.close();
+  });
+  const details=byId('colophon');
+  details.ontoggle=()=>{
+    if(details.open) details.scrollIntoView({block:'nearest'});
+  };
+  function update(){
+    if(!button.disabled){
+      cover.dataset.web='ready';
+      observer.disconnect();
+    }else if(!error.hidden){
+      disabled('This browser couldn’t start the interactive edition. Try Chrome or Safari with WebGL 2 enabled.');
+    }
+  }
+  function disabled(text){
+    if(!button.disabled)return;
+    cover.dataset.web='unavailable';
+    status.textContent=text;
+  }
+  const observer=new MutationObserver(update);
+  observer.observe(button,{attributes:true,attributeFilter:['disabled']});
+  observer.observe(error,{attributes:true,attributeFilter:['hidden']});
+  window.addEventListener('error',event=>{
+    if(event.target?.matches?.('script[type="module"]'))disabled('The interactive edition couldn’t load. Check your connection and refresh to try again.');
+  },true);
+  update();
+  setTimeout(()=>{
+    if(cover.dataset.web==='waiting')status.textContent='Still loading the interactive edition…';
+  },5500);
+  setTimeout(()=>{
+    if(cover.dataset.web==='waiting')disabled('The interactive edition is taking longer than usual. Refresh to try again.');
+  },30000);
+})();
+
+</script>
+</body>
+</html>
