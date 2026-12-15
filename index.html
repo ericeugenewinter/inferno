@@ -11,6 +11,10 @@
   <link rel="canonical" href="https://ericeugenewinter.github.io/inferno/">
   <link rel="preload" href="./assets/frontispiece-CgSfFmXX.jpg" as="image" fetchpriority="high">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:site_name" content="Dante’s Divine Comedy">
   <meta property="og:title" content="Dante’s Divine Comedy · Inferno | Eric Winter">
   <meta property="og:url" content="https://ericeugenewinter.github.io/inferno/">
@@ -18,7 +22,7 @@
   <meta property="og:image" content="https://ericeugenewinter.github.io/inferno/assets/frontispiece-CgSfFmXX.jpg">
   <meta property="og:image:alt" content="Dante in red on a ledge in the dark wood, looking down into the circles of Hell.">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-DPuW3UBG.js"></script>
+  <script type="module" crossorigin src="./assets/index-D-ov1jRX.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
   <link rel="modulepreload" crossorigin href="./assets/three.module-Cb7-wLjN.js">
   <link rel="modulepreload" crossorigin href="./assets/carving-De6ZPZ2T.js">
@@ -175,8 +179,15 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
   .cover .folio {font-size:14px;gap:2px 10px}
   .cover .folio a {font-size:14px}
 }
+#film-rescue {
+  position:fixed; top:clamp(58px,10dvh,110px); left:50%; transform:translateX(-50%);
+  width:max-content;max-width:92vw; z-index:8; border:1px solid #926744; color:#fff3da;
+  background:#100d17f7; padding:12px 18px; text-align:center; font:16px/1.5 var(--serif);
+}
+#film-rescue a {margin-left:4px; color:#ffd193; white-space:nowrap;text-underline-offset:3px}
+@media(max-height:480px) {#film-rescue {top:12px;padding:7px 14px;}}
 </style>
-<noscript><style>.cover-actions,.cover .folio label,#web-status,#sound-switch{display:none!important}</style></noscript>
+<noscript><style>.cover-actions,.cover .folio label,#web-status,#sound-switch,#foreword form{display:none!important} #foreword{position:relative;display:block;margin:40px auto;max-height:none} #foreword:target{scroll-margin-top:18px}</style></noscript>
 </head>
 <body data-view="title" data-web="waiting">
   <canvas id="view" aria-label="Three-dimensional view of the dark wood"></canvas>
@@ -204,8 +215,8 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
     <section class="cover" id="cover" aria-labelledby="book-title">
       <div class="rubric">Inferno &nbsp;·&nbsp; Cantos I–XXXIV</div>
       <h1 id="book-title">Dante’s<br><span>Divine Comedy</span></h1>
-      <p class="byline">An independent project by <strong>Eric Winter</strong></p>
-      <p class="preamble">I began this project because, in reading Dante, I wanted to see precisely what he saw. I had scarcely anticipated becoming quite so concerned with the seating arrangements upon the back of a monster. <button id="read-note" type="button" aria-haspopup="dialog" hidden>Read on <span aria-hidden="true">→</span></button></p>
+      <p class="byline">An independent 3D adaptation by <strong>Eric Winter</strong></p>
+      <p class="preamble">Upon beginning the <i>Inferno</i>, I was under the impression that it was Dante who had lost his way. I had not proceeded very far before discovering that there were two of us. <button id="read-note" type="button" aria-label="Read on, a note from Eric Winter" aria-haspopup="dialog" hidden>Read on <span aria-hidden="true">→</span></button></p>
       <div class="cover-actions">
         <button class="primary" id="start-tour" type="button" disabled><svg width="11" height="13" viewBox="0 0 11 13" fill="currentColor" aria-hidden="true"><path d="M1 1l9 5.5L1 12z"/></svg><span id="tour-label">5-minute tour</span></button>
         <button class="secondary" id="enter" type="button" disabled>Full journey</button>
@@ -213,7 +224,7 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
         <button class="secondary" id="resume-reading" type="button" hidden>Resume journey</button>
       </div>
       <p class="folio"><label>Tour pace <select id="tour-pace" aria-label="Tour pace"></select></label></p>
-      <p id="web-status" role="status">Loading the interactive edition…</p><noscript><p>Enable JavaScript to enter the interactive edition.</p></noscript>
+      <p id="web-status" role="status">Loading the interactive edition…</p><noscript><p>Enable JavaScript for the interactive edition.</p><a href="#foreword">Read the introduction</a></noscript>
     </section>
     <section class="intro" id="intro" aria-label="Introduction" hidden>
       <p>You are Dante Alighieri.</p>
@@ -444,18 +455,19 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
   <form method="dialog"><button class="close-note" type="submit" aria-label="Close introduction" autofocus>×</button></form>
   <header>
     <div class="rubric">A note from Eric Winter</div>
-    <h2 id="foreword-title">Of the seating arrangements</h2>
+    <h2 id="foreword-title">In the company of two poets</h2>
   </header>
   <div class="letter">
-    <p>One would imagine that, of the two gentlemen about to descend into the eighth circle of Hell upon the back of Geryon, the guide would sit in front.</p>
-    <p>He sits behind.</p>
-    <p>Virgil is quite particular about this. He wishes to be between Dante and the tail. A few lines later, Dante, who is by now thoroughly terrified, wishes to ask Virgil to hold him. He doubts that he has managed to say a word. Virgil has already put his arms around him.</p>
-    <p>How very like Virgil, I thought, to answer a request Dante could scarcely make.</p>
-    <p>I undertook this adaptation of the <i>Inferno</i> independently, as an outgrowth of my reading of the <i>Divine Comedy</i>. In endeavoring to get the monster right, I found myself returning to the poem to see precisely where one man had put his arms. I should very much like you to notice them, too.</p>
+    <p>In writing my reflections on the <i>Divine Comedy</i> for class, I had, on several occasions, taken the liberty of introducing myself into the poem.</p>
+    <p>I rather liked the company.</p>
+    <p>I wanted to see, as nearly as I could, what Dante saw. How much of the road ahead was visible to him? What could he hear long before he could see where the sound came from? And where, at any given moment, was Virgil?</p>
+    <p>Quite independently of my assignments, I undertook to follow the two poets in three dimensions through all thirty-four cantos of the <i>Inferno</i>, from the dark wood to the stars.</p>
+    <p>It is a rather curious consequence of this undertaking that, in order to advance either gentleman a few paces, I have frequently been obliged to go back several pages.</p>
+    <p>Reader, if you have a few minutes to spare, I should be delighted to have your company as well.</p>
   </div>
   <div class="foreword-end">
-    <cite>Inferno XVII, 79–99</cite>
-    <button id="visit-flight" type="button" class="primary" hidden>See the flight <span aria-hidden="true">→</span></button>
+    <cite>Eric Winter</cite>
+    <button id="begin-from-note" type="button" class="primary" hidden>Begin the tour <span aria-hidden="true">→</span></button>
   </div>
   <details id="colophon">
     <summary>About the adaptation and credits</summary>
@@ -476,11 +488,20 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
   const note=byId('foreword');
   const error=byId('error');
   const launch=byId('read-note');
+  const begin=byId('begin-from-note');
+  begin.onclick=()=>{
+    note.close();
+    button.click();
+  };
   launch.hidden=false;
   launch.onclick=()=>{
     note.showModal();
     note.scrollTop=0;
   };
+  if(location.hash==='#about'){
+    launch.onclick();
+    history.replaceState(null,'',location.pathname+location.search);
+  }
   note.addEventListener('click',e=>{
     if(e.target!==note)return;
     const r=note.getBoundingClientRect();
@@ -490,9 +511,35 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
   details.ontoggle=()=>{
     if(details.open) details.scrollIntoView({block:'nearest'});
   };
+  const fallback=byId('film-rescue');
+  if(fallback){
+    const canvas=byId('view');
+    let lost=false;
+    const status=byId('tour-retry');
+    const pause=byId('tour-pause');
+    let timer;
+    const suggest=message=>{
+      if(message)fallback.querySelector('span').textContent=message;
+      fallback.hidden=!message;
+    };
+    function check(){
+      clearTimeout(timer);
+      if(lost)return suggest('3D graphics were interrupted.');
+      if(cover.dataset.view!=='tour'||!pause.hidden||!byId('tour-replay').hidden)return suggest();
+      if(!status.hidden)return suggest('The recorded edition is also available.');
+      timer=setTimeout(()=>suggest('The 3D scenes are still loading.'),9600);
+    }
+    canvas.addEventListener('webglcontextlost',()=>{lost=true; check()});
+    canvas.addEventListener('webglcontextrestored',()=>{lost=false; check()});
+    const state=new MutationObserver(check);
+    for(const input of [pause,status,byId('tour-replay')])
+      state.observe(input,{attributes:true,attributeFilter:['hidden']});
+    state.observe(cover,{attributes:true,attributeFilter:['data-view']});
+  }
   function update(){
     if(!button.disabled){
       cover.dataset.web='ready';
+      begin.hidden=false;
       observer.disconnect();
     }else if(!error.hidden){
       disabled('This browser couldn’t start the interactive edition. Try Chrome or Safari with WebGL 2 enabled.');
