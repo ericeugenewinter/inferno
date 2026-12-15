@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0a10">
+<title>Inferno · The five-minute film | Eric Winter</title>
+<meta name="description" content="Watch Eric Winter’s illustrated journey through Dante’s Inferno in just under five minutes, with a score and a transcript.">
+<meta name="author" content="Eric Winter">
+<link rel="icon" type="image/svg+xml" href="../assets/laurel-DMg0M3ou.svg">
+<link rel="canonical" href="https://ericeugenewinter.github.io/inferno/film/">
+<meta property="og:image" content="https://ericeugenewinter.github.io/inferno/assets/frontispiece-CgSfFmXX.jpg">
+<meta property="og:title" content="Inferno · An independent project by Eric Winter">
+<meta property="og:type" content="video.other">
+<meta property="og:url" content="https://ericeugenewinter.github.io/inferno/film/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f6c789;--serif:Baskerville,"Times New Roman",serif}
+body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at 78% 0%,#27191b,transparent 68vh),#0b0a10;color:#f7ead7;font:16px/1.4 system-ui,sans-serif}
+main{width:min(92vw,1440px,max(64vw,(100svh - 190px)*16/9));margin:auto;padding:24px 0 42px}
+header,.details{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+h1{font:400 clamp(27px,3vw,47px)/1.07 var(--serif);letter-spacing:-.03em;margin:0}
+.byline{color:#efd4b3;font:italic clamp(17px,1.65vw,22px)/1.4 var(--serif);margin:.25em 0 0}
+a,button,select,summary{color:var(--gold);cursor:pointer;font:inherit;text-underline-offset:.24em}
+:focus-visible{outline:2px solid #ffc565;outline-offset:4px}
+a:hover,summary:hover{color:white}
+header a,.details a,summary,select,footer{font:500 14px/1.56 system-ui,sans-serif}
+header a,.details a{text-decoration:none;padding:.7rem 0}
+header a:hover,.details a:hover{text-decoration:underline}
+figure{margin:20px 0 12px;position:relative;aspect-ratio:16/9;box-shadow:0 0 0 1px #e6ab5b40;background:#030408}
+video{display:block;width:100%;height:100%;object-fit:contain}
+#play{position:absolute;inset:0;background:linear-gradient(#09081117,#07080d55);border:0;display:grid;place-items:center;padding:0;width:100%;height:100%}
+#play span{width:clamp(60px,6.25vw,92px);height:clamp(60px,6.25vw,92px);display:grid;place-items:center;
+border-radius:50%;background:#ffe1af;box-shadow:0 4px 40px #08090ee6,0 0 0 6px #090a11bb,0 0 0 7px #f4c88caa;color:#30191a}
+#play svg{margin-left:6%;width:37%}
+#play:hover span{background:#ffebcd}
+[hidden]{display:none!important}
+label{display:flex;align-items:center;gap:12px;font:italic 19px var(--serif);color:#efd4b3;min-width:0}
+select{min-height:42px;max-width:100%;color:#f8deb9;background:#0d0b12;padding:6px 9px;border:1px solid #9e784e7a;border-radius:0}
+.details{margin:0 0 14px;gap:6px 14px}
+details{border-block:1px solid #e9ad6638}
+summary{padding:16px 0}
+ol{padding:0 0 15px;list-style:none;margin:0;font:19px/1.34 var(--serif)}
+li a{color:#f5e6d6;text-decoration:none;display:grid;grid-template-columns:8em 1fr;gap:12px;padding:9px 0}
+li a:hover{background:#ffffff07;color:#ffdfb6}
+li time{display:block;font-size:13px;color:#f6c789;font-family:system-ui,sans-serif;font-variant-numeric:tabular-nums}
+li b{font-weight:400;color:#ffcc8b}
+footer{margin-top:18px;color:#d6c4ac;font-weight:400}
+footer a{white-space:nowrap}
+@media(max-width:775px),(orientation:portrait) {
+ main{width:min(92vw,850px);padding-top:20px}
+ header a{order:-1;flex:1 1 100%;padding:5px 0}
+ label{font-size:17px;gap:8px;flex-wrap:wrap}
+ figure{margin:20px -4vw 14px}
+ li a{grid-template-columns:1fr;gap:3px}
+ select{font-size:14px}
+ ol{font-size:18px}
+}
+@media(orientation:landscape) and (max-height:550px) {
+ main{width:min(100vw,177.778svh);padding:0 0 26px;display:flex;flex-direction:column}
+ figure{order:-1;margin:0}
+ header,.details,details,footer{margin:10px 4vw}
+ header a{order:0;flex:0 1 auto}
+ h1{font-size:26px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Dante’s Inferno</h1><p class="byline">An independent project by Eric Winter</p></div>
+  <a href="../">← Interactive edition</a>
+</header>
+<figure>
+  <video id="movie" aria-label="The five-minute journey through Inferno, with music and on-screen text" controls playsinline preload="none" poster="../assets/frontispiece-CgSfFmXX.jpg">
+    <source src="./inferno.mp4" type="video/mp4">
+    <track kind="chapters" label="Cantos" srclang="en" src="./cantos.vtt">
+    <a href="./inferno.mp4">Open the film</a>
+  </video>
+  <button id="play" type="button" aria-label="Play the film" hidden><span><svg viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1L19 11 2 21Z" fill="currentColor"/></svg></span></button>
+</figure>
+<div class="details">
+  <label id="selector" hidden>Jump to canto <select id="jump"><option value="0">Opening</option><option value="2.000">I · The three beasts</option>
+<option value="27.576">II · Beatrice’s plea</option>
+<option value="30.382">III · The gate and Acheron</option>
+<option value="38.087">IV · Limbo</option>
+<option value="40.937">V · Francesca and the storm</option>
+<option value="52.697">VI · Cerberus</option>
+<option value="55.567">VII · The rolling weights</option>
+<option value="57.997">VIII · The city of Dis</option>
+<option value="60.897">IX · The Furies</option>
+<option value="65.717">X · The burning tombs</option>
+<option value="68.137">XI · Force and fraud</option>
+<option value="70.637">XII · The Minotaur and the river</option>
+<option value="75.907">XIII · The wood of the suicides</option>
+<option value="81.680">XIV · The burning sand</option>
+<option value="83.886">XV · Brunetto Latini</option>
+<option value="86.246">XVI · The abyss</option>
+<option value="90.722">XVII · The flight</option>
+<option value="118.508">XVIII · Malebolge</option>
+<option value="126.079">XIX · The simonists</option>
+<option value="138.237">XX · The diviners</option>
+<option value="141.004">XXI · The devils of the pitch</option>
+<option value="143.819">XXII · The escape from the pitch</option>
+<option value="154.974">XXIII · The leaden cloaks</option>
+<option value="160.356">XXIV · The thieves</option>
+<option value="166.866">XXV · The transformations</option>
+<option value="172.286">XXVI · The divided flame</option>
+<option value="186.269">XXVII · The friar’s story</option>
+<option value="195.670">XXVIII · The sowers of discord</option>
+<option value="201.440">XXIX · The falsifiers</option>
+<option value="206.319">XXX · The counterfeiters</option>
+<option value="211.243">XXXI · The well of giants</option>
+<option value="228.134">XXXII · The frozen lake</option>
+<option value="236.323">XXXIII · The tower of hunger</option>
+<option value="250.605">XXXIV · To see the stars again</option></select></label>
+  <a href="./inferno.mp4">Open MP4 · 4 min 53 s ↗</a>
+</div>
+<p id="problem" role="alert" hidden>Playback was interrupted. Try the MP4 link above, or read the captions below.</p>
+<details>
+  <summary>Read the film captions</summary>
+  <ol id="transcript"><li><a href="./inferno.mp4#t=0.000" data-t="0.000"><time datetime="PT0.000S">00:00 &nbsp; I–XXXIV</time><span><b>Into the Inferno</b> &nbsp; Cantos I–XXXIV</span></a></li>
+<li><a href="./inferno.mp4#t=2.000" data-t="2.000"><time datetime="PT2.000S">00:02 &nbsp; I.1–6</time><span>Midway through life, I was lost.</span></a></li>
+<li><a href="./inferno.mp4#t=4.857" data-t="4.857"><time datetime="PT4.857S">00:04 &nbsp; I.13–21</time><span>Sunlight eased my fear.</span></a></li>
+<li><a href="./inferno.mp4#t=7.073" data-t="7.073"><time datetime="PT7.073S">00:07 &nbsp; I.31–36</time><span>A spotted lonza blocked me.</span></a></li>
+<li><a href="./inferno.mp4#t=10.173" data-t="10.173"><time datetime="PT10.173S">00:10 &nbsp; I.37–43</time><span>Morning gave me hope.</span></a></li>
+<li><a href="./inferno.mp4#t=12.213" data-t="12.213"><time datetime="PT12.213S">00:12 &nbsp; I.44–48</time><span>A lion seemed to approach.</span></a></li>
+<li><a href="./inferno.mp4#t=14.863" data-t="14.863"><time datetime="PT14.863S">00:14 &nbsp; I.49–54</time><span>A she-wolf crushed my hope.</span></a></li>
+<li><a href="./inferno.mp4#t=17.381" data-t="17.381"><time datetime="PT17.381S">00:17 &nbsp; I.55–60</time><span>She drove me back.</span></a></li>
+<li><a href="./inferno.mp4#t=20.841" data-t="20.841"><time datetime="PT20.841S">00:20 &nbsp; I.61–63</time><span>Someone appeared.</span></a></li>
+<li><a href="./inferno.mp4#t=23.126" data-t="23.126"><time datetime="PT23.126S">00:23 &nbsp; I.79–87</time><span><b>Dante</b> &nbsp; Are you Virgil, my master?</span></a></li>
+<li><a href="./inferno.mp4#t=25.526" data-t="25.526"><time datetime="PT25.526S">00:25 &nbsp; I.112–117</time><span><b>Virgil</b> &nbsp; Follow me.</span></a></li>
+<li><a href="./inferno.mp4#t=27.576" data-t="27.576"><time datetime="PT27.576S">00:27 &nbsp; II.70–74</time><span>Virgil recalled Beatrice. “Love moved me.”</span></a></li>
+<li><a href="./inferno.mp4#t=30.382" data-t="30.382"><time datetime="PT30.382S">00:30 &nbsp; III.1–9</time><span><b>Above the gate</b> &nbsp; Abandon all hope, you who enter.</span></a></li>
+<li><a href="./inferno.mp4#t=33.382" data-t="33.382"><time datetime="PT33.382S">00:33 &nbsp; III.52–57</time><span>Crowds raced after a banner.</span></a></li>
+<li><a href="./inferno.mp4#t=35.782" data-t="35.782"><time datetime="PT35.782S">00:35 &nbsp; III.109–111</time><span>Charon struck the stragglers.</span></a></li>
+<li><a href="./inferno.mp4#t=38.087" data-t="38.087"><time datetime="PT38.087S">00:38 &nbsp; IV.94–102</time><span>The poets welcomed me as sixth.</span></a></li>
+<li><a href="./inferno.mp4#t=40.937" data-t="40.937"><time datetime="PT40.937S">00:40 &nbsp; V.7–12</time><span>Minos counted with his tail.</span></a></li>
+<li><a href="./inferno.mp4#t=43.887" data-t="43.887"><time datetime="PT43.887S">00:43 &nbsp; V.82–87</time><span>Like doves, two souls came.</span></a></li>
+<li><a href="./inferno.mp4#t=46.537" data-t="46.537"><time datetime="PT46.537S">00:46 &nbsp; V.127–138</time><span><b>Francesca</b> &nbsp; He kissed me, trembling. We read no farther.</span></a></li>
+<li><a href="./inferno.mp4#t=50.187" data-t="50.187"><time datetime="PT50.187S">00:50 &nbsp; V.139–142</time><span>I fainted with pity.</span></a></li>
+<li><a href="./inferno.mp4#t=52.697" data-t="52.697"><time datetime="PT52.697S">00:52 &nbsp; VI.25–27</time><span>Virgil fed Cerberus earth.</span></a></li>
+<li><a href="./inferno.mp4#t=55.567" data-t="55.567"><time datetime="PT55.567S">00:55 &nbsp; VII.28–30</time><span>“Why hoard?” “Why squander?”</span></a></li>
+<li><a href="./inferno.mp4#t=57.997" data-t="57.997"><time datetime="PT57.997S">00:57 &nbsp; VIII.82–87</time><span>Over a thousand challenged me.</span></a></li>
+<li><a href="./inferno.mp4#t=60.897" data-t="60.897"><time datetime="PT60.897S">01:00 &nbsp; IX.37–42</time><span>Three Furies sprang up.</span></a></li>
+<li><a href="./inferno.mp4#t=63.297" data-t="63.297"><time datetime="PT63.297S">01:03 &nbsp; IX.88–90</time><span>The messenger’s rod opened Dis.</span></a></li>
+<li><a href="./inferno.mp4#t=65.717" data-t="65.717"><time datetime="PT65.717S">01:05 &nbsp; X.40–45</time><span>Farinata asked, “Your ancestors?”</span></a></li>
+<li><a href="./inferno.mp4#t=68.137" data-t="68.137"><time datetime="PT68.137S">01:08 &nbsp; XI.22–27</time><span><b>Virgil</b> &nbsp; Harm by force or fraud.</span></a></li>
+<li><a href="./inferno.mp4#t=70.637" data-t="70.637"><time datetime="PT70.637S">01:10 &nbsp; XII.22–27</time><span>The Minotaur staggered. “Run!”</span></a></li>
+<li><a href="./inferno.mp4#t=72.957" data-t="72.957"><time datetime="PT72.957S">01:12 &nbsp; XII.100–105</time><span>Tyrants eyebrow-deep in boiling blood.</span></a></li>
+<li><a href="./inferno.mp4#t=75.907" data-t="75.907"><time datetime="PT75.907S">01:15 &nbsp; XIII.31–33</time><span>I snapped a twig. A cry!</span></a></li>
+<li><a href="./inferno.mp4#t=78.837" data-t="78.837"><time datetime="PT78.837S">01:18 &nbsp; XIII.34–39</time><span><b>The bleeding trunk</b> &nbsp; We were human. Now thorn bushes.</span></a></li>
+<li><a href="./inferno.mp4#t=81.680" data-t="81.680"><time datetime="PT81.680S">01:21 &nbsp; XIV.28–30</time><span>Fire fell like snow.</span></a></li>
+<li><a href="./inferno.mp4#t=83.886" data-t="83.886"><time datetime="PT83.886S">01:23 &nbsp; XV.25–30</time><span>“Are you here, Ser Brunetto?”</span></a></li>
+<li><a href="./inferno.mp4#t=86.246" data-t="86.246"><time datetime="PT86.246S">01:26 &nbsp; XVI.112–114</time><span>Virgil cast my cord.</span></a></li>
+<li><a href="./inferno.mp4#t=88.498" data-t="88.498"><time datetime="PT88.498S">01:28 &nbsp; XVI.130–136</time><span>A shape swam upward.</span></a></li>
+<li><a href="./inferno.mp4#t=90.722" data-t="90.722"><time datetime="PT90.722S">01:30 &nbsp; XVII.10–15</time><span>A kindly face. Hairy paws. A painted serpent’s body.</span></a></li>
+<li><a href="./inferno.mp4#t=95.496" data-t="95.496"><time datetime="PT95.496S">01:35 &nbsp; XVII.25–27</time><span>A forked, scorpion-like sting.</span></a></li>
+<li><a href="./inferno.mp4#t=98.396" data-t="98.396"><time datetime="PT98.396S">01:38 &nbsp; XVII.91–96</time><span>I doubt I spoke. Virgil held me.</span></a></li>
+<li><a href="./inferno.mp4#t=102.256" data-t="102.256"><time datetime="PT102.256S">01:42 &nbsp; XVII.97–99</time><span><b>Virgil</b> &nbsp; Go, Geryon. Descend gently.</span></a></li>
+<li><a href="./inferno.mp4#t=105.166" data-t="105.166"><time datetime="PT105.166S">01:45 &nbsp; XVII.100–102</time><span>He backed away like a boat.</span></a></li>
+<li><a href="./inferno.mp4#t=108.416" data-t="108.416"><time datetime="PT108.416S">01:48 &nbsp; XVII.103–105</time><span>His paws drew air toward him.</span></a></li>
+<li><a href="./inferno.mp4#t=112.016" data-t="112.016"><time datetime="PT112.016S">01:52 &nbsp; XVII.121–126</time><span>Fires. Cries. I clung tighter.</span></a></li>
+<li><a href="./inferno.mp4#t=115.166" data-t="115.166"><time datetime="PT115.166S">01:55 &nbsp; XVII.133–134</time><span>He set us down.</span></a></li>
+<li><a href="./inferno.mp4#t=118.508" data-t="118.508"><time datetime="PT118.508S">01:58 &nbsp; XVIII.7–9</time><span>Ten trenches ringed the well.</span></a></li>
+<li><a href="./inferno.mp4#t=121.108" data-t="121.108"><time datetime="PT121.108S">02:01 &nbsp; XVIII.109–114</time><span>People submerged in excrement.</span></a></li>
+<li><a href="./inferno.mp4#t=123.729" data-t="123.729"><time datetime="PT123.729S">02:03 &nbsp; XVIII.120–126</time><span><b>Alessio</b> &nbsp; My flatteries drowned me.</span></a></li>
+<li><a href="./inferno.mp4#t=126.079" data-t="126.079"><time datetime="PT126.079S">02:06 &nbsp; XIX.1–6</time><span><b>Dante narrating</b> &nbsp; You sell the sacred!</span></a></li>
+<li><a href="./inferno.mp4#t=128.509" data-t="128.509"><time datetime="PT128.509S">02:08 &nbsp; XIX.22–30</time><span>Both soles burned.</span></a></li>
+<li><a href="./inferno.mp4#t=130.461" data-t="130.461"><time datetime="PT130.461S">02:10 &nbsp; XIX.112–114</time><span><b>Dante</b> &nbsp; You worship gold and silver.</span></a></li>
+<li><a href="./inferno.mp4#t=133.161" data-t="133.161"><time datetime="PT133.161S">02:13 &nbsp; XIX.118–123</time><span>He kicked. Anger? Conscience?</span></a></li>
+<li><a href="./inferno.mp4#t=135.387" data-t="135.387"><time datetime="PT135.387S">02:15 &nbsp; XIX.130–133</time><span>Virgil set me down.</span></a></li>
+<li><a href="./inferno.mp4#t=138.237" data-t="138.237"><time datetime="PT138.237S">02:18 &nbsp; XX.13–18</time><span>Faces reversed, they walked backward.</span></a></li>
+<li><a href="./inferno.mp4#t=141.004" data-t="141.004"><time datetime="PT141.004S">02:21 &nbsp; XXI.43–45</time><span>A devil hurled someone into pitch.</span></a></li>
+<li><a href="./inferno.mp4#t=143.819" data-t="143.819"><time datetime="PT143.819S">02:23 &nbsp; XXII.34–36</time><span>Another hung by his hair.</span></a></li>
+<li><a href="./inferno.mp4#t=146.719" data-t="146.719"><time datetime="PT146.719S">02:26 &nbsp; XXII.121–126</time><span>He leapt clear. A devil followed.</span></a></li>
+<li><a href="./inferno.mp4#t=149.939" data-t="149.939"><time datetime="PT149.939S">02:29 &nbsp; XXII.127–132</time><span>Fear outflew wings.</span></a></li>
+<li><a href="./inferno.mp4#t=151.989" data-t="151.989"><time datetime="PT151.989S">02:31 &nbsp; XXII.139–141</time><span>Fighting, two devils fell in.</span></a></li>
+<li><a href="./inferno.mp4#t=154.974" data-t="154.974"><time datetime="PT154.974S">02:34 &nbsp; XXIII.43–51</time><span>Virgil carried me like a son.</span></a></li>
+<li><a href="./inferno.mp4#t=157.874" data-t="157.874"><time datetime="PT157.874S">02:37 &nbsp; XXIII.64–67</time><span>Gilded cloaks of lead.</span></a></li>
+<li><a href="./inferno.mp4#t=160.356" data-t="160.356"><time datetime="PT160.356S">02:40 &nbsp; XXIV.97–99</time><span>A snake struck.</span></a></li>
+<li><a href="./inferno.mp4#t=162.356" data-t="162.356"><time datetime="PT162.356S">02:42 &nbsp; XXIV.100–102</time><span>He burned to ash.</span></a></li>
+<li><a href="./inferno.mp4#t=164.256" data-t="164.256"><time datetime="PT164.256S">02:44 &nbsp; XXIV.103–105</time><span>Ashes became flesh again.</span></a></li>
+<li><a href="./inferno.mp4#t=166.866" data-t="166.866"><time datetime="PT166.866S">02:46 &nbsp; XXV.49–51</time><span>A six-footed serpent seized another.</span></a></li>
+<li><a href="./inferno.mp4#t=169.416" data-t="169.416"><time datetime="PT169.416S">02:49 &nbsp; XXV.61–66</time><span>They fused like hot wax.</span></a></li>
+<li><a href="./inferno.mp4#t=172.286" data-t="172.286"><time datetime="PT172.286S">02:52 &nbsp; XXVI.55–57</time><span><b>Virgil</b> &nbsp; Ulysses and Diomedes burn together.</span></a></li>
+<li><a href="./inferno.mp4#t=174.678" data-t="174.678"><time datetime="PT174.678S">02:54 &nbsp; XXVI.118–120</time><span><b>Ulysses</b> &nbsp; “Pursue virtue and knowledge.”</span></a></li>
+<li><a href="./inferno.mp4#t=177.360" data-t="177.360"><time datetime="PT177.360S">02:57 &nbsp; XXVI.121–126</time><span><b>Ulysses</b> &nbsp; We made our oars wings.</span></a></li>
+<li><a href="./inferno.mp4#t=180.460" data-t="180.460"><time datetime="PT180.460S">03:00 &nbsp; XXVI.139–141</time><span><b>Ulysses</b> &nbsp; The whirlwind plunged our bow under.</span></a></li>
+<li><a href="./inferno.mp4#t=184.010" data-t="184.010"><time datetime="PT184.010S">03:04 &nbsp; XXVI.142</time><span><b>Ulysses</b> &nbsp; The sea closed overhead.</span></a></li>
+<li><a href="./inferno.mp4#t=186.269" data-t="186.269"><time datetime="PT186.269S">03:06 &nbsp; XXVII.106–111</time><span><b>The friar</b> &nbsp; I advised, “Promise much. Deliver little.”</span></a></li>
+<li><a href="./inferno.mp4#t=189.169" data-t="189.169"><time datetime="PT189.169S">03:09 &nbsp; XXVII.118–120</time><span><b>The friar quoting the cherub</b> &nbsp; “No absolution without repentance.”</span></a></li>
+<li><a href="./inferno.mp4#t=192.330" data-t="192.330"><time datetime="PT192.330S">03:12 &nbsp; XXVII.124–126</time><span><b>The friar</b> &nbsp; Minos coiled his tail eight times.</span></a></li>
+<li><a href="./inferno.mp4#t=195.670" data-t="195.670"><time datetime="PT195.670S">03:15 &nbsp; XXVIII.121–123</time><span>A head swung like a lantern.</span></a></li>
+<li><a href="./inferno.mp4#t=198.430" data-t="198.430"><time datetime="PT198.430S">03:18 &nbsp; XXVIII.139–142</time><span><b>Bertran</b> &nbsp; I divided others. Now I’m divided.</span></a></li>
+<li><a href="./inferno.mp4#t=201.440" data-t="201.440"><time datetime="PT201.440S">03:21 &nbsp; XXIX.43–45</time><span>Their cries pierced me.</span></a></li>
+<li><a href="./inferno.mp4#t=203.909" data-t="203.909"><time datetime="PT203.909S">03:23 &nbsp; XXIX.82–84</time><span>They scraped off scabs.</span></a></li>
+<li><a href="./inferno.mp4#t=206.319" data-t="206.319"><time datetime="PT206.319S">03:26 &nbsp; XXX.88–90</time><span><b>Master Adam</b> &nbsp; I debased the gold florins.</span></a></li>
+<li><a href="./inferno.mp4#t=208.774" data-t="208.774"><time datetime="PT208.774S">03:28 &nbsp; XXX.103–108</time><span>A drumbeat. Adam struck back.</span></a></li>
+<li><a href="./inferno.mp4#t=211.243" data-t="211.243"><time datetime="PT211.243S">03:31 &nbsp; XXXI.10–15</time><span>A horn louder than thunder.</span></a></li>
+<li><a href="./inferno.mp4#t=213.943" data-t="213.943"><time datetime="PT213.943S">03:33 &nbsp; XXXI.31–33</time><span><b>Virgil</b> &nbsp; You’re looking at giants!</span></a></li>
+<li><a href="./inferno.mp4#t=216.773" data-t="216.773"><time datetime="PT216.773S">03:36 &nbsp; XXXI.133–135</time><span>Virgil embraced me.</span></a></li>
+<li><a href="./inferno.mp4#t=219.657" data-t="219.657"><time datetime="PT219.657S">03:39 &nbsp; XXXI.136–138</time><span>Like a leaning tower,</span></a></li>
+<li><a href="./inferno.mp4#t=222.192" data-t="222.192"><time datetime="PT222.192S">03:42 &nbsp; XXXI.139–141</time><span>Antaeus bent over us.</span></a></li>
+<li><a href="./inferno.mp4#t=224.724" data-t="224.724"><time datetime="PT224.724S">03:44 &nbsp; XXXI.142–143</time><span>He lowered us gently.</span></a></li>
+<li><a href="./inferno.mp4#t=228.134" data-t="228.134"><time datetime="PT228.134S">03:48 &nbsp; XXXII.46–48</time><span>Tears froze their eyelids shut.</span></a></li>
+<li><a href="./inferno.mp4#t=230.764" data-t="230.764"><time datetime="PT230.764S">03:50 &nbsp; XXXII.70–72</time><span>A thousand faces, purple with cold.</span></a></li>
+<li><a href="./inferno.mp4#t=233.644" data-t="233.644"><time datetime="PT233.644S">03:53 &nbsp; XXXII.133–135</time><span><b>Dante</b> &nbsp; Why are you eating him?</span></a></li>
+<li><a href="./inferno.mp4#t=236.323" data-t="236.323"><time datetime="PT236.323S">03:56 &nbsp; XXXIII.13–15</time><span><b>The man above</b> &nbsp; I was Ugolino. He’s Archbishop Ruggieri.</span></a></li>
+<li><a href="./inferno.mp4#t=239.222" data-t="239.222"><time datetime="PT239.222S">03:59 &nbsp; XXXIII.46–48</time><span><b>Ugolino</b> &nbsp; They nailed the door shut.</span></a></li>
+<li><a href="./inferno.mp4#t=242.103" data-t="242.103"><time datetime="PT242.103S">04:02 &nbsp; XXXIII.67–69</time><span><b>Ugolino quoting Gaddo</b> &nbsp; “Father, why don’t you help me?”</span></a></li>
+<li><a href="./inferno.mp4#t=245.403" data-t="245.403"><time datetime="PT245.403S">04:05 &nbsp; XXXIII.75</time><span><b>Ugolino</b> &nbsp; Hunger proved stronger than grief.</span></a></li>
+<li><a href="./inferno.mp4#t=248.295" data-t="248.295"><time datetime="PT248.295S">04:08 &nbsp; XXXIII.97–99</time><span>Crystal visors of tears.</span></a></li>
+<li><a href="./inferno.mp4#t=250.605" data-t="250.605"><time datetime="PT250.605S">04:10 &nbsp; XXXIV.19–21</time><span><b>Virgil</b> &nbsp; There’s Dis. Take courage.</span></a></li>
+<li><a href="./inferno.mp4#t=254.105" data-t="254.105"><time datetime="PT254.105S">04:14 &nbsp; XXXIV.46–48</time><span>Two wings per face.</span></a></li>
+<li><a href="./inferno.mp4#t=257.264" data-t="257.264"><time datetime="PT257.264S">04:17 &nbsp; XXXIV.53–54</time><span>He wept from six eyes.</span></a></li>
+<li><a href="./inferno.mp4#t=259.913" data-t="259.913"><time datetime="PT259.913S">04:19 &nbsp; XXXIV.61–63</time><span><b>Virgil</b> &nbsp; Judas kicks, head inside.</span></a></li>
+<li><a href="./inferno.mp4#t=262.413" data-t="262.413"><time datetime="PT262.413S">04:22 &nbsp; XXXIV.64–66</time><span><b>Virgil</b> &nbsp; Brutus twists in silence.</span></a></li>
+<li><a href="./inferno.mp4#t=264.513" data-t="264.513"><time datetime="PT264.513S">04:24 &nbsp; XXXIV.67</time><span><b>Virgil</b> &nbsp; Cassius looks powerful.</span></a></li>
+<li><a href="./inferno.mp4#t=266.379" data-t="266.379"><time datetime="PT266.379S">04:26 &nbsp; XXXIV.70–72</time><span>Virgil waited for the wings.</span></a></li>
+<li><a href="./inferno.mp4#t=269.179" data-t="269.179"><time datetime="PT269.179S">04:29 &nbsp; XXXIV.73–75</time><span>Down, tuft by tuft.</span></a></li>
+<li><a href="./inferno.mp4#t=271.829" data-t="271.829"><time datetime="PT271.829S">04:31 &nbsp; XXXIV.79–81</time><span>He turned. Back into Hell?</span></a></li>
+<li><a href="./inferno.mp4#t=276.131" data-t="276.131"><time datetime="PT276.131S">04:36 &nbsp; XXXIV.109–111</time><span><b>Virgil</b> &nbsp; You crossed the point all weight seeks.</span></a></li>
+<li><a href="./inferno.mp4#t=279.631" data-t="279.631"><time datetime="PT279.631S">04:39 &nbsp; XXXIV.136–138</time><span>Then the sky!</span></a></li>
+<li><a href="./inferno.mp4#t=283.261" data-t="283.261"><time datetime="PT283.261S">04:43 &nbsp; XXXIV.139</time><span>We came out to see the stars again.</span></a></li>
+<li><a href="./inferno.mp4#t=290.000" data-t="290.000"><time datetime="PT290.000S">04:50 &nbsp; XXXIV.139</time><span><b>End of Inferno</b> &nbsp; <i lang="it">E quindi uscimmo a riveder le stelle.</i></span></a></li></ol>
+</details>
+<footer>Recorded from the interactive adaptation of <i>Inferno</i>, Cantos I–XXXIV. The sound is instrumental and all dialogue appears on screen. <a href="../#about">Project notes and credits</a></footer>
+</main>
+<script>
+const video=document.querySelector('#movie');
+const button=document.querySelector('#play');
+const jump=document.querySelector('#jump');
+const options=Array.from(jump.options);
+const problem=document.querySelector('#problem');
+video.controls=false;
+button.hidden=false;
+document.querySelector('#selector').hidden=false;
+function playAt(t){
+  button.hidden=true;
+  video.controls=true;
+  problem.hidden=true;
+  if(t!==undefined)video.currentTime=t;
+  video.play().catch(e=>{
+    if(e.name!=='AbortError')problem.hidden=false;
+  });
+}
+button.onclick=()=>{playAt();video.focus({preventScroll:true})};
+video.addEventListener('play',()=>{video.controls=true;button.hidden=true});
+video.addEventListener('error',()=>{button.hidden=true;problem.hidden=false});
+function trackCurrent(){
+  const active=options.filter(o=>Number(o.value)<=video.currentTime+.05).at(-1);
+  if(active&&document.activeElement!==jump)jump.value=active.value;
+}
+video.addEventListener('timeupdate',trackCurrent);
+jump.addEventListener('blur',trackCurrent);
+jump.onchange=()=>{playAt(Number(jump.value));video.scrollIntoView({block:'nearest'})};
+document.querySelector('#transcript').addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  playAt(Number(a.dataset.t));
+  video.scrollIntoView({block:'center'});
+  video.focus({preventScroll:true});
+});
+</script>
+</body>
+</html>

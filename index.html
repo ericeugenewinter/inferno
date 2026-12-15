@@ -12,14 +12,14 @@
   <link rel="preload" href="./assets/frontispiece-CgSfFmXX.jpg" as="image" fetchpriority="high">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image:width" content="1672">
-  <meta property="og:image:height" content="941">
-  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:site_name" content="Dante’s Divine Comedy">
   <meta property="og:title" content="Dante’s Divine Comedy · Inferno | Eric Winter">
   <meta property="og:url" content="https://ericeugenewinter.github.io/inferno/">
   <meta property="og:description" content="Follow Dante and Virgil from the dark wood to the stars. An independent, interactive adaptation of all 34 cantos of Inferno by Eric Winter.">
   <meta property="og:image" content="https://ericeugenewinter.github.io/inferno/assets/frontispiece-CgSfFmXX.jpg">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:alt" content="Dante in red on a ledge in the dark wood, looking down into the circles of Hell.">
   <meta name="twitter:card" content="summary_large_image">
   <script type="module" crossorigin src="./assets/index-D-ov1jRX.js"></script>
@@ -223,7 +223,7 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
         <button class="secondary" id="browse-scenes" type="button" aria-haspopup="dialog" aria-keyshortcuts="I" disabled><svg width="21" height="19" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 5 2 1 3v13q6-1.5 11 1.5Q17 14.5 23 16V3c-4-1-7-1-11 2v12.5"/><path d="M4 7q3-.5 5 1M15 8q2-1.5 5-1"/></svg>Browse scenes</button>
         <button class="secondary" id="resume-reading" type="button" hidden>Resume journey</button>
       </div>
-      <p class="folio"><label>Tour pace <select id="tour-pace" aria-label="Tour pace"></select></label></p>
+      <p class="folio"><label>Tour pace <select id="tour-pace" aria-label="Tour pace"></select></label> <a class="film-link" href="./film/">Watch the film</a></p>
       <p id="web-status" role="status">Loading the interactive edition…</p><noscript><p>Enable JavaScript for the interactive edition.</p><a href="#foreword">Read the introduction</a></noscript>
     </section>
     <section class="intro" id="intro" aria-label="Introduction" hidden>
@@ -296,7 +296,7 @@ body[data-web=unavailable] .film-link:hover {background:#ffeace}
       <span role="status" id="load-status"></span>
       <button class="secondary" id="retry" type="button" hidden>Retry loading</button>
     </div>
-  </main>
+  <aside id="film-rescue" role="status" hidden><span></span> <a href="./film/">Watch the film</a></aside></main>
   <footer class="controls">
     <div class="passage-tools" id="passage-tools" role="group" aria-label="Passage playback" hidden>
       <button class="reader-action" id="continue" title="Next passage (→)" aria-keyshortcuts="ArrowRight" type="button">Next Passage <span aria-hidden="true">›</span></button>
